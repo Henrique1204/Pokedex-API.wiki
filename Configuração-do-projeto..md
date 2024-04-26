@@ -1,5 +1,3 @@
-# Configuração do projeto
-
 Para executar este projeto, é necessário ter o Node.js, NPM ou Yarn instalados em seu computador, bem como ter clonado o projeto anteriormente. Não abordaremos como instalar o Node.js nem como clonar repositórios do GitHub aqui.
 
 Além disso, será necessário ter o PostgreSQL ou o MongoDB instalados para servir como banco de dados
