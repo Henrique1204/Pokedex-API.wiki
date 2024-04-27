@@ -8,7 +8,7 @@ Este endpoint retorna uma lista paginada de Pokémon da Pokédex.
 
 #### Response
 
-```ts
+```json
 {
   "next": 2,
   "prev": null,
@@ -52,7 +52,7 @@ Este endpoint retorna informações sobre um Pokémon específico com base no n�
 
 #### Response
 
-```ts
+```json
 {
   "id": 25,
   "name": "pikachu",
