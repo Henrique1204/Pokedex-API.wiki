@@ -58,3 +58,43 @@ Após a conclusão do processo, você pode verificar se os dados foram carregado
 1. Abra uma consulta SQL no pgAdmin clicando com o botão direito do mouse no banco de dados e selecionando "Query Tool".
 
 2. Execute consultas SQL para verificar se os dados foram carregados corretamente.
+
+## Passo 3: Configurando banco de dados NoSQL.
+
+Iremos utilizar o mongodb como a base de dados NoSQL, ao escolher essa opção vamos assumir que você já tenha o `Mongodb` e o `Mongo Compass` instalados na sua máquina, além de ter uma experiência com o `MongoDB Atlas`.
+
+#### Passo 3.1: Acessar MongoDB Atlas.
+
+1. Acesse o [site do MongoDB Atlas](https://www.mongodb.com/atlas/database) e clique em "Start Free".
+
+2. Crie uma conta ou logue em uma que já existente.
+
+#### Passo 3.3: Criando projeto.
+
+1.  Na home do Atlas, caso não esteja lá, clique no logo para voltar, vá em `Projects` e clique em `New Project`.
+
+2. Preencha os campos como preferir.
+
+#### Passo 3.2: Criando database e cluster.
+
+1. Dentro do painel de `Data Services`, acesse a opção `Deployment > Database` na barra lateral esquerda.
+
+2. Clique em `Build a database`.
+
+3. Preencha os campos até chegar a parte de autenticação.
+
+4. Preencha o username e senha para garantir a autenticação do seu banco e prossiga.
+
+5. Ao chegar na parte de conexão, copie a string de conexão e prossiga até a conclusão.
+
+#### Passo 3.3: Importando dados.
+
+1. Abra o Mongo Compass.
+
+2. Crie uma nova conexão utilizando a string de conexão obtida dentro do do `Passo 3.2`.
+
+3. Crie um novo banco chamado `Pokedex` e uma coleção chamada `Pokemon`.
+
+4. Acesse a coleção e clique em `ADD DATA`, depois escolha a opção `import JSON or CSV file`.
+
+5. Selecione o arquivo `pokedexDatabase.json` presente na raiz do projeto clonado e prossiga.
