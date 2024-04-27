@@ -98,3 +98,16 @@ Iremos utilizar o mongodb como a base de dados NoSQL, ao escolher essa opção v
 4. Acesse a coleção e clique em `ADD DATA`, depois escolha a opção `import JSON or CSV file`.
 
 5. Selecione o arquivo `pokedexDatabase.json` presente na raiz do projeto clonado e prossiga.
+
+## Passo 4: Criação dos environments.
+
+Crie um arquivo `.env` dentro da raiz do projeto clonado e preencha da seguinte forma:
+
+```
+DATABASE_URL_POSTGRES=postgres://<usuário para acesso ao banco>:@<host>:<porta>/pokedex/pokemon
+DATABASE_URL_MONGODB=<string de conexão gerada dentro de `PASSO 3.2`>
+DATABASE_HOSTNAME=<host>
+DATABASE_USERNAME=<usuário para acesso ao banco>
+DATABASE_PASSWORD=<senha para acesso ao banco>
+DATABASE_NAME=pokedex
+```
